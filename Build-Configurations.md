@@ -6,7 +6,7 @@ Before `premake5`ing, you could set some environment variables to change some bu
 
 ## Client
 * `USE_IRRKLANG` Apples on non-Windows. If defined, it will use the irrKlang sound library and enable sound.
-* `IRRKLANG_PRO` Apples on Windows. If defined, it will use the pro version of irrKlang. Overwrite the `irrKlang.lib` with your purchased pro version to build.
+* `irrklang_pro` Apples on Windows. If defined, it will use the pro version of irrKlang. Overwrite the `irrKlang.lib` with your purchased pro version to build.
 * `NO_IRRKLANG` Applies on Windows. If defined, it will not use the irrKlang sound library and disable sound.
 * `YGOPRO_NO_XP_TOOLSET` Applies on Windows. If defined, it will not use the Windows XP Toolset. THhis may be useful when debugging on your own machine for non-release use. This
 * `YGOPRO_LUA_SAFE` If defined, it will disable the `os` and `io` lua libraries, to prevent harming your computer with dangerous lua scripts.
